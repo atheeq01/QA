@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "session_id": "win-session-001",
+  "target_kind": "winforms",
+  "pid": 4242,
+  "process_start_time_100ns": 133770000000000000,
+  "hwnd": 198204,
+  "observation_revision": 3,
+  "window_title": "QA Forge WinForms Fixture",
+  "dpi": 96,
+  "scale_factor": 1.0,
+  "style_mode": "debug_helper",
+  "truncated": false,
+  "elements": [
+    {
+      "automation_id": "SignInButton",
+      "role": "button",
+      "name": "Sign in",
+      "class_name": "WindowsForms10.BUTTON",
+      "enabled": true,
+      "visible": true,
+      "offscreen": false,
+      "redacted": false,
+      "patterns": ["invoke"],
+      "bounds_physical_px": {
+        "unit": "physical_px",
+        "x": 120.0,
+        "y": 340.0,
+        "width": 110.0,
+        "height": 32.0
+      },
+      "bounds_window_px": {
+        "unit": "physical_px",
+        "x": 20.0,
+        "y": 240.0,
+        "width": 110.0,
+        "height": 32.0
+      },
+      "bounds_dip": {
+        "unit": "dip",
+        "x": 20.0,
+        "y": 240.0,
+        "width": 110.0,
+        "height": 32.0
+      },
+      "style": {
+        "foreground": { "value": "#FFFFFF", "unit": "hex_rgb", "provenance": "runtime_property" },
+        "background": { "value": "#176B4D", "unit": "hex_rgb", "provenance": "runtime_property" },
+        "font_family": { "value": "Segoe UI", "unit": "font_family", "provenance": "runtime_property" },
+        "font_size": { "value": "9.75", "unit": "pt", "provenance": "runtime_property" },
+        "font_weight": { "value": "400", "unit": "css_weight", "provenance": "runtime_property" },
+        "padding": { "value": "6,10,6,10", "unit": "px", "provenance": "runtime_property" }
+      }
+    },
+    {
+      "automation_id": "PasswordInput",
+      "role": "edit",
+      "name": "[REDACTED]",
+      "class_name": "WindowsForms10.EDIT",
+      "enabled": true,
+      "visible": true,
+      "offscreen": false,
+      "redacted": true,
+      "patterns": ["value"],
+      "bounds_physical_px": {
+        "unit": "physical_px",
+        "x": 120.0,
+        "y": 180.0,
+        "width": 240.0,
+        "height": 28.0
+      },
+      "bounds_window_px": {
+        "unit": "physical_px",
+        "x": 20.0,
+        "y": 80.0,
+        "width": 240.0,
+        "height": 28.0
+      },
+      "bounds_dip": {
+        "unit": "dip",
+        "x": 20.0,
+        "y": 80.0,
+        "width": 240.0,
+        "height": 28.0
+      },
+      "style": null
+    }
+  ]
+}

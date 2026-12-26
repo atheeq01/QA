@@ -1,0 +1,288 @@
+.studio-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  padding: 12px 16px;
+  gap: 12px;
+}
+.studio-shell .studio-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.studio-shell .brand-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.studio-shell .brand-block h1 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+.studio-shell .badge,
+.studio-shell .pill {
+  font-size: 0.78rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--muted);
+  border: 1px solid var(--border);
+}
+.studio-shell .toolbar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.studio-shell .inline-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+}
+.studio-shell button,
+.studio-shell select,
+.studio-shell input[type='text'] {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--foreground);
+  background: var(--card);
+  border: 1px solid var(--input);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+.studio-shell button {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--border);
+  cursor: pointer;
+}
+.studio-shell button.secondary-btn {
+  color: var(--foreground);
+  background: var(--muted);
+  border-color: var(--input);
+}
+.studio-shell button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.studio-shell .error-banner {
+  padding: 8px 12px;
+  background: var(--fail-surface);
+  border: 1px solid var(--destructive);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+.studio-shell .busy-banner {
+  padding: 6px 12px;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.82rem;
+}
+.studio-shell .studio-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  flex: 1;
+  min-height: 0;
+}
+.studio-shell .panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.studio-shell .panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.studio-shell .panel-header h2 {
+  font-size: 0.95rem;
+  margin: 0;
+}
+.studio-shell .side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.studio-shell .muted-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted-foreground);
+}
+.studio-shell .confirm-card {
+  padding: 10px;
+  background: var(--warning-surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+.studio-shell .confirm-card p {
+  margin: 4px 0 8px;
+}
+.studio-shell .confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.studio-shell .chat-log {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  padding: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.studio-shell .chat-msg {
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+}
+.studio-shell .chat-user {
+  background: var(--muted);
+}
+.studio-shell .chat-assistant {
+  background: transparent;
+}
+.studio-shell .chat-system {
+  background: transparent;
+  color: var(--muted-foreground);
+}
+.studio-shell .chat-role {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 2px;
+}
+.studio-shell .trace-mini {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 0.76rem;
+  color: var(--muted-foreground);
+}
+.studio-shell .chat-form {
+  display: flex;
+  gap: 8px;
+}
+.studio-shell .chat-form input {
+  flex: 1;
+}
+.studio-shell .verdict-card,
+.studio-shell .probe-card {
+  padding: 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.83rem;
+}
+.studio-shell .verdict-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.studio-shell .verdict-pill,
+.studio-shell .step-status {
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.76rem;
+  background: var(--muted);
+}
+.studio-shell .status-passed {
+  background: var(--success-surface);
+  color: var(--success);
+}
+.studio-shell .status-failed {
+  background: var(--fail-surface);
+  color: var(--destructive);
+}
+.studio-shell .verdict-meta {
+  margin-top: 6px;
+  font-size: 0.76rem;
+  color: var(--muted-foreground);
+}
+.studio-shell .step-list,
+.studio-shell .replay-preview {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+.studio-shell .evidence-items {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8rem;
+}
+.studio-shell .step-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.studio-shell .step-detail {
+  width: 100%;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+}
+.studio-shell .policy-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.studio-shell .policy-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8rem;
+}
+.studio-shell .policy-form label.checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.studio-shell .policy-status {
+  padding: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+
+.studio-shell { padding: 0; gap: 0; }
+.studio-shell .studio-header { border: 0; border-radius: 0; border-bottom: 1px solid var(--border); }
+.studio-shell .studio-grid { display: flex; flex-direction: column; width: min(100%, 54rem); margin-inline: auto; padding: 12px clamp(12px, 3vw, 32px); overflow-y: auto; }
+.studio-shell .chat-column { flex: 1; min-height: 22rem; }
+.studio-shell .chat-log { background: transparent; border: 0; }
+.studio-shell .chat-user { margin-inline-start: auto; }
+.studio-shell .chat-msg { white-space: pre-wrap; overflow-wrap: anywhere; }
+.studio-shell .chat-form { background: var(--card); }
+.studio-shell .chat-form input { min-width: 0; }
+.studio-shell .panel-header { flex-wrap: wrap; }
+.studio-shell .side-column { flex: none; }
+.studio-shell .side-column summary { padding-block: 8px; }
+.studio-shell button:hover:enabled { background: var(--primary-hover); }
+.studio-shell button.secondary-btn:hover:enabled { background: var(--sidebar-accent); }

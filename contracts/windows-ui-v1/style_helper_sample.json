@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "pid": 4242,
+  "toolkit": "wpf",
+  "controls": [
+    {
+      "automation_id": "LowContrastLabel",
+      "foreground": { "value": "#D7D9D7", "unit": "hex_rgb", "provenance": "runtime_property" },
+      "background": { "value": "#FFFFFF", "unit": "hex_rgb", "provenance": "runtime_property" },
+      "font_family": { "value": "Segoe UI", "unit": "font_family", "provenance": "runtime_property" },
+      "font_size": { "value": "13", "unit": "dip", "provenance": "runtime_property" },
+      "font_weight": { "value": "400", "unit": "css_weight", "provenance": "runtime_property" },
+      "padding": { "value": "2,4,2,4", "unit": "dip", "provenance": "runtime_property" }
+    }
+  ]
+}

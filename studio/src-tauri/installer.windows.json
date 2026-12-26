@@ -1,0 +1,20 @@
+{
+  "bundle": {
+    "targets": [
+      "nsis"
+    ],
+    "resources": {
+      "../../target/release/ui_automation.exe": "ui_automation.exe",
+      "qa-forge-portable": "qa-forge-portable",
+      "../../target/installer-workers/windows-mcp/": "workers/windows-mcp/",
+      "../../target/installer-workers/target-mcp/": "workers/target-mcp/"
+    },
+    "active": true,
+    "windows": {
+      "webviewInstallMode": {
+        "type": "offlineInstaller"
+      }
+    }
+  },
+  "version": "0.4.4"
+}

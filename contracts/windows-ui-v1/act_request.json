@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "session_id": "win-session-001",
+  "expected_revision": 3,
+  "locator": {
+    "kind": "automation_id",
+    "automation_id": "PasswordInput",
+    "ancestor_automation_id": "LoginView"
+  },
+  "action": {
+    "kind": "fill",
+    "input": {
+      "secret_ref": "fixture.password"
+    }
+  },
+  "mode": "semantic",
+  "timeout_ms": 3000
+}

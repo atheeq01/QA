@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "web-fixture",
+  "environment": "isolated-test",
+  "profiles": [
+    {
+      "id": "web-dev",
+      "platform": "chromium",
+      "working_dir": "fixtures/web",
+      "build_job": null,
+      "launch_job": "web-dev-server",
+      "readiness": {
+        "url": "http://127.0.0.1:4173/",
+        "test_id": "app-ready",
+        "timeout_ms": 30000
+      },
+      "owned_process": true
+    }
+  ],
+  "registered_jobs": [
+    {
+      "id": "web-dev-server",
+      "program": "npm",
+      "args": [
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "4173",
+        "--strictPort"
+      ]
+    },
+    {
+      "id": "web-build",
+      "program": "npm",
+      "args": [
+        "run",
+        "build"
+      ]
+    }
+  ],
+  "allowed_http_origins": [
+    "http://127.0.0.1:4173"
+  ],
+  "ai": {
+    "mode": "disabled",
+    "allow_cloud": false
+  }
+}

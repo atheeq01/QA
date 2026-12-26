@@ -1,0 +1,20 @@
+[
+  {
+    "key": "SHOP-101",
+    "issue_type": "Bug",
+    "title": "Checkout total ignores the displayed discount",
+    "description": "Use the checkout workshop with a 12,000 minor-unit subtotal, ten items, membership, coupon and standard delivery to zone one. The total should apply the capped discount before tax."
+  },
+  {
+    "key": "SHOP-102",
+    "issue_type": "Bug",
+    "title": "Exactly qualifying orders still pay standard shipping",
+    "description": "Use zone one, standard delivery, no discounts, and an exact 10,000 minor-unit subtotal. The shipping line should be zero at the published boundary."
+  },
+  {
+    "key": "SHOP-103",
+    "issue_type": "Enhancement",
+    "title": "Show why a shipping charge applies",
+    "description": "Show whether the delivery zone, shipping option, or discount-adjusted subtotal determines the shipping charge."
+  }
+]

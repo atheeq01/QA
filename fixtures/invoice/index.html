@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice INV-QA-004</title>
+  <link rel="stylesheet" href="/invoice.css">
+</head>
+<body>
+  <div id="app-shell">
+    <header class="toolbar" data-testid="invoice-toolbar">
+      <div class="toolbar-meta">
+        <span class="toolbar-label">Identity:</span>
+        <span data-testid="invoice-identity"></span>
+      </div>
+      <div class="toolbar-actions">
+        <span class="status-badge" data-testid="print-status" hidden></span>
+        <button type="button" data-testid="invoice-print" disabled>Print Invoice</button>
+      </div>
+    </header>
+
+    <section class="error-panel" data-testid="app-error" hidden></section>
+
+    <section class="corrupt-panel" data-testid="corrupt-panel" hidden>
+      <span>Corrupt mode active. Dedicated malformed PDF download:</span>
+      <a data-testid="corrupt-download" download="invoice-corrupt.pdf" href="#">Download Corrupt PDF</a>
+    </section>
+
+    <div class="confirm-dialog" data-testid="print-confirmation" role="dialog" aria-modal="false" aria-labelledby="confirm-title" hidden>
+      <div class="confirm-box">
+        <h2 id="confirm-title">Confirm Print / Save</h2>
+        <p>Proceed with printing invoice <strong data-testid="confirm-identity"></strong>?</p>
+        <div class="confirm-actions">
+          <button type="button" data-testid="invoice-print-cancel">Cancel</button>
+          <button type="button" data-testid="invoice-print-confirm">Confirm Print</button>
+        </div>
+      </div>
+    </div>
+
+    <main id="invoice-root" class="invoice-pages" data-testid="invoice-pages"></main>
+  </div>
+
+  <script src="/invoice.js"></script>
+</body>
+</html>

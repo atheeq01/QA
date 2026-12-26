@@ -1,0 +1,250 @@
+@page {
+  size: A4 portrait;
+  margin: 15mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f2f2f2;
+  color: #000000;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11pt;
+  line-height: 1.45;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+#app-shell {
+  min-height: 100vh;
+  padding-bottom: 24px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #000000;
+}
+
+.toolbar-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar-label {
+  font-weight: 700;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  font-family: inherit;
+  font-size: 10.5pt;
+  padding: 6px 14px;
+  border: 1px solid #000000;
+  background: #ffffff;
+  color: #000000;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #000000;
+  color: #ffffff;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border: 1px solid #000000;
+  font-size: 9.5pt;
+  text-transform: uppercase;
+}
+
+.ready-indicator {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid #000000;
+  font-size: 9.5pt;
+  font-weight: 700;
+}
+
+.error-panel,
+.corrupt-panel {
+  max-width: 210mm;
+  margin: 16px auto 0;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: 1px solid #000000;
+}
+
+.corrupt-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.corrupt-panel[hidden],
+.error-panel[hidden],
+.confirm-dialog[hidden],
+.status-badge[hidden] {
+  display: none;
+}
+
+.confirm-dialog {
+  max-width: 210mm;
+  margin: 16px auto 0;
+  padding: 16px;
+  background: #ffffff;
+  border: 2px solid #000000;
+}
+
+.confirm-box h2 {
+  margin: 0 0 8px;
+  font-size: 12pt;
+}
+
+.confirm-box p {
+  margin: 0 0 12px;
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.invoice-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 12px;
+}
+
+.invoice-page {
+  width: 210mm;
+  min-height: 267mm;
+  padding: 15mm;
+  background: #ffffff;
+  border: 1px solid #000000;
+  color: #000000;
+}
+
+.invoice-page.geometry-alternative {
+  width: 279.4mm;
+  min-height: 191.9mm;
+  padding: 12mm;
+}
+
+.page-header {
+  border-bottom: 1px solid #000000;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.page-header-row {
+  font-weight: 700;
+}
+
+.page-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.invoice-line {
+  white-space: pre;
+}
+
+.page-footer {
+  margin-top: 16px;
+  padding-top: 8px;
+  border-top: 1px solid #000000;
+}
+
+.invoice-total-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.invoice-total {
+  font-weight: 700;
+  white-space: pre;
+}
+
+.invoice-total-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 48%;
+  height: 100%;
+  background: #ffffff;
+  z-index: 10;
+  pointer-events: none;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff;
+  }
+
+  #app-shell {
+    padding-bottom: 0;
+  }
+
+  .toolbar,
+  .error-panel,
+  .corrupt-panel,
+  .confirm-dialog {
+    display: none !important;
+  }
+
+  .invoice-pages {
+    display: block;
+    padding: 0;
+    gap: 0;
+  }
+
+  .invoice-page {
+    width: auto;
+    min-height: 0;
+    padding: 0;
+    border: none;
+    margin: 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .invoice-page.geometry-alternative {
+    width: auto;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .invoice-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}

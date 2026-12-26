@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "session_id": "win-session-001",
+  "capture_id": "win-cap-001",
+  "observation_revision": 4,
+  "dpi": 96,
+  "scale_factor": 1.0,
+  "window_width_px": 720,
+  "window_height_px": 560,
+  "redacted_control_count": 1,
+  "screenshot_path": ".qa-data/visual/win-cap-001.png",
+  "overlay_path": ".qa-data/visual/win-cap-001.overlay.png"
+}

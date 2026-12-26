@@ -1,0 +1,39 @@
+{
+  "name": "qa-forge-studio",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "preinstaller:windows": "node scripts/prepare-installer.mjs",
+    "installer:windows": "cargo tauri build --config src-tauri/installer.windows.json",
+    "dev": "node ./scripts/run-vite.mjs dev",
+    "tauri": "cargo tauri",
+    "build": "node ./scripts/run-vite.mjs build",
+    "typecheck": "node ./scripts/run-vite.mjs typecheck",
+    "test": "node --experimental-strip-types ./scripts/test-chat-presentation.mjs && node --experimental-strip-types ./scripts/test-runtime-verdict.mjs && node --experimental-strip-types ./scripts/test-settings-policy.mjs"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "cmdk": "^1.1.1",
+    "lucide-react": "^0.468.0",
+    "radix-ui": "^1.4.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.8.0",
+    "remark-gfm": "^4.0.1",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^2.6.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "5.8.3",
+    "vite": "6.4.6"
+  }
+}

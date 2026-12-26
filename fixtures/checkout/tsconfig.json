@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "paths": {
+      "react": ["../../studio/node_modules/@types/react/index.d.ts"],
+      "react/jsx-runtime": ["../../studio/node_modules/@types/react/jsx-runtime.d.ts"],
+      "react-dom/client": ["../../studio/node_modules/@types/react-dom/client.d.ts"]
+    }
+  },
+  "include": ["Checkout.tsx", "main.tsx"]
+}

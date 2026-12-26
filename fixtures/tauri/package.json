@@ -1,0 +1,10 @@
+{
+  "name": "qa-forge-tauri-fixture",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node ./scripts/run-vite.mjs dev",
+    "build": "node ./scripts/run-vite.mjs build"
+  }
+}
